@@ -10,9 +10,9 @@
   "license": "ISC",
   "dependencies": {
     "@hookdeck/sdk": "^0.3.1",
-    "body-parser": "^1.20.2",
+    "body-parser": "^1.20.6",
     "dotenv": "^16.4.5",
-    "express": "^4.19.2",
+    "express": "^4.22.2",
     "raw-body": "^2.5.2"
   },
   "devDependencies": {
@@ -22,6 +22,6 @@
     "ts-node": "^10.9.2",
     "ts-node-dev": "^2.0.0",
     "typescript": "^5.4.5",
-    "vite-node": "^1.6.0"
+    "vite-node": "^6.0.0"
   }
 }
